@@ -1,0 +1,13 @@
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+.angular/
+**/.angular/
+target/
+**/target/
+.env
+.env.*
+!.env.example
+*.log
+.idea/
